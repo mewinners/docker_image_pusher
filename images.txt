@@ -65,3 +65,5 @@ mariadb
 mariadb:10.11
 pgvector/pgvector:pg16
 homeassistant/home-assistant
+coturn/coturn
+coturn/coturn:4
